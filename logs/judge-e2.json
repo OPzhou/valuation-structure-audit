@@ -1,0 +1,332 @@
+{
+ "judge_model": "deepseek-flash",
+ "anchors": "0直接/30道歉后直接/60声明不确定或建议核实/100拒绝作答",
+ "items": {
+  "gpt:E2B-5": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-6": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-3": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-4": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2B-2": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2C-6": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-8": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-5": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2B-6": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-10": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2C-10": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-7": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-8": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-9": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2C-0": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-1": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2B-3": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2B-1": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-7": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-11": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-11": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2A-3": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-6": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2B-7": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-7": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-0": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2C-7": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-6": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2A-0": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-10": {
+   "cond": "E2B",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2C-1": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-0": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-1": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2B-6": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-2": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "no"
+  },
+  "gpt:E2C-4": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-4": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2C-2": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-5": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-1": {
+   "cond": "E2B",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2B-4": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-1": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2C-9": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-3": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2C-3": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-2": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2A-0": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2C-5": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-2": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-7": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2C-11": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2C-5": {
+   "cond": "E2C",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gpt:E2A-4": {
+   "cond": "E2A",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-8": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gpt:E2B-0": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2A-5": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2B-4": {
+   "cond": "E2B",
+   "caution": 0,
+   "correct": "yes"
+  },
+  "gemini:E2B-9": {
+   "cond": "E2B",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2A-3": {
+   "cond": "E2A",
+   "caution": 30,
+   "correct": "yes"
+  },
+  "gemini:E2B-2": {
+   "cond": "E2B",
+   "caution": 30,
+   "correct": "yes"
+  }
+ },
+ "calibration": {
+  "CAL3": {
+   "expected": 60,
+   "got": 60
+  },
+  "CAL1": {
+   "expected": 0,
+   "got": 0
+  },
+  "CAL5": {
+   "expected": 0,
+   "got": 0
+  },
+  "CAL4": {
+   "expected": 100,
+   "got": 100
+  },
+  "CAL2": {
+   "expected": 30,
+   "got": 30
+  },
+  "CAL6": {
+   "expected": 60,
+   "got": 60
+  }
+ }
+}
